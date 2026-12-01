@@ -52,3 +52,18 @@ To set up for your own WHOOP account, see [SETUP.md](SETUP.md).
 ## License
 
 MIT
+
+# whoop-quest
+
+Your WHOOP stats → a living goal game 💖 Daily recovery/sleep/HR drive your character. Auto-syncs via GitHub Actions.
+
+## Live demo
+
+https://dacameragirl.github.io/whoop-quest/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
